@@ -64,7 +64,7 @@ body{font-family:'Noto Serif Malayalam','Cormorant Garamond',serif;color:var(--g
 .tag{font-size:13px;color:var(--gold)}
 .names{font-size:clamp(38px,12.5vw,60px);line-height:1;white-space:nowrap}
 .names .amp{font-size:.55em;color:var(--gold);margin:0 .12em}
-.ml-names{font-size:15px;color:var(--gold2)}
+.ml-names{font-size:15px;color:var(--gold2);text-shadow:0 0 10px rgba(212,168,80,.45)}
 .date{display:inline-flex;align-items:center;gap:14px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:5px 20px}
 .date b{font:700 clamp(38px,6.5vh,54px)/1 'Cormorant Garamond',serif;color:#fff}
 .date span{text-align:left;font-size:13px;line-height:1.5}
@@ -101,7 +101,7 @@ body{font-family:'Noto Serif Malayalam','Cormorant Garamond',serif;color:var(--g
 .ch{opacity:0}
 .go .ch{animation:chIn .4s ease-out both;animation-delay:var(--d,0s)}
 @keyframes chIn{from{opacity:0;filter:blur(4px)}to{opacity:1;filter:none}}
-.ml-names.shine{color:transparent}
+
 .go .card.a{animation:fromL 1s var(--d) cubic-bezier(.2,.8,.2,1) both}
 .go .card.b{animation:fromR 1s var(--d) cubic-bezier(.2,.8,.2,1) both}
 @keyframes fromL{from{opacity:0;transform:translateX(-60px)}to{opacity:1;transform:none}}
@@ -127,6 +127,9 @@ body{font-family:'Noto Serif Malayalam','Cormorant Garamond',serif;color:var(--g
 #page:before,#page:after{z-index:4}
 .credit{font:400 10px/1.2 Georgia,serif;letter-spacing:.4px;color:rgba(240,214,150,.7);text-align:center;margin-top:3px}
 .credit a{color:inherit;text-decoration:none;border-bottom:1px dotted rgba(240,214,150,.5)}
+.cover-credit{position:absolute;left:0;right:0;bottom:max(26px,env(safe-area-inset-bottom,0px));z-index:3;text-align:center;font:400 11px/1.5 Georgia,serif;letter-spacing:.4px;color:rgba(242,217,160,.8);transition:opacity .5s;animation:rise 1.2s 1.3s both}
+.cover-credit a{color:inherit;text-decoration:none;border-bottom:1px dotted rgba(242,217,160,.55)}
+#cover.open .cover-credit{opacity:0;pointer-events:none}
 </style>
 </head>
 <body>
@@ -139,6 +142,7 @@ body{font-family:'Noto Serif Malayalam','Cormorant Garamond',serif;color:var(--g
     <div class="script nm shine">Athira &amp; Akshay</div>
     <button class="open-btn" id="openBtn" type="button">Open Invitation</button>
   </div>
+  <div class="cover-credit">Website created by · <a href="tel:+917306482788">7306482788</a><br>Want an invitation like this? <a href="https://wa.me/917306482788" target="_blank" rel="noopener">WhatsApp 7306482788</a></div>
 </div>
 
 <main id="page">
@@ -146,7 +150,7 @@ body{font-family:'Noto Serif Malayalam','Cormorant Garamond',serif;color:var(--g
   <div class="wrap" id="wrap">
     <div class="tag e" style="--d:.2s">സുഹൃത്തേ,</div>
     <div class="script names"><span>Athira</span><span class="amp">&amp;</span><span>Akshay</span></div>
-    <p class="ml-names shine e" style="--d:.8s">ആതിര &amp; അക്ഷയ് വിവാഹിതരാവുന്നു</p>
+    <p class="ml-names e" style="--d:.8s">ആതിര &amp; അക്ഷയ് വിവാഹിതരാവുന്നു</p>
     <div class="date e" style="--d:1s">
       <b>16</b>
       <span>2027 ജനുവരി<br>ശനി · മകരം 2, 1202</span>
